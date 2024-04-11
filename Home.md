@@ -34,3 +34,5 @@ oneswap aims to provide a smooth VM migration path from vCenter to OpenNebula KV
 ### If you are going to install context on the guest with this utility:
 - Download necessary context packages from the github
 - Place them all in a specific directory, default at /var/lib/one/context/  ( --context argument )
+
+Proceed to [Workload Preparaton](https://github.com/OpenNebula/one-swap/wiki/Workload-Preparation)
