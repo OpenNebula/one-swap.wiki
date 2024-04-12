@@ -8,4 +8,3 @@ OneSwap aims to provide a smooth VM migration path from vCenter to OpenNebula KV
 2. [Workload Preparation](https://github.com/OpenNebula/one-swap/wiki/2.-Workload-Preparation)
 3. [Usage and Limitations](https://github.com/OpenNebula/one-swap/wiki/3.-Usage-and-Limitation)
 4. [Parameters](https://github.com/OpenNebula/one-swap/wiki/4.-Parameters)
-5. [Extra Considerations](https://github.com/OpenNebula/one-swap/wiki/5.-Extra-Considerations)
